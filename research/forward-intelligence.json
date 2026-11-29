@@ -1,17 +1,17 @@
 {
   "schema": "invo-v6.8-forward-intelligence-1",
-  "created_utc": "2026-11-29T15:06:05.811Z",
+  "created_utc": "2026-11-29T15:49:11.098Z",
   "forward_started_utc": "2026-11-17T17:56:59.050Z",
-  "forward_updated_utc": "2026-11-29T15:06:05.757Z",
+  "forward_updated_utc": "2026-11-29T15:49:11.026Z",
   "historical_report_utc": "2026-11-29T02:24:10.304Z",
   "required_samples": {
     "min_closed_per_strategy_market": 30,
     "min_closed_total": 100
   },
   "aggregate": {
-    "closed": 539,
+    "closed": 540,
     "open": 2,
-    "pending": 1,
+    "pending": 0,
     "expired": 0,
     "unresolved": 0
   },
@@ -1686,30 +1686,30 @@
           }
         },
         "sweep": {
-          "closed": 24,
-          "open": 1,
+          "closed": 25,
+          "open": 0,
           "pending": 0,
           "expired": 0,
           "unresolved": 0,
           "costs": {
             "8": {
               "forward": {
-                "count": 24,
+                "count": 25,
                 "wins": 13,
-                "losses": 11,
+                "losses": 12,
                 "flat": 0,
-                "net_expectancy_pct": 0.15769564639112046,
-                "win_rate_pct": 54.166666666666664,
+                "net_expectancy_pct": 0.10818782053547554,
+                "win_rate_pct": 52,
                 "win_rate_wilson_95pct": {
-                  "lower": 0.35074553553106635,
-                  "upper": 0.7210894164831857
+                  "lower": 0.334982179531473,
+                  "upper": 0.6996899607103998
                 },
-                "profit_factor": 1.5094536817680244,
-                "sum_net_pct": 3.78469551,
-                "median_net_pct": 0.33464736,
+                "profit_factor": 1.3178655430047044,
+                "sum_net_pct": 2.70469551,
+                "median_net_pct": 0.27876915,
                 "worst_net_pct": -1.08,
                 "best_net_pct": 1.42,
-                "sample_equity_compounded_pct": 3.76078028,
+                "sample_equity_compounded_pct": 2.64016385,
                 "sample_max_drawdown_pct": 3.23666187,
                 "risk_warning": "Illustrative equally-sized sequential paper trade sequence, not executable portfolio P/L; overlapping signals and missing funding/slippage are ignored."
               },
@@ -1721,29 +1721,29 @@
                 "end_utc": "2026-11-29T02:20:00.000Z",
                 "scope": "RETROSPECTIVE_LAST_25PCT_SAME_14_DAY_WINDOW"
               },
-              "difference_pct": 0.21598706196665,
+              "difference_pct": 0.16647923611100507,
               "assessment": "INSUFFICIENT_FORWARD_GROUP_SAMPLE",
               "interpretation": "Exploratory; historical selection and clustered paper trades can invalidate naive confidence assumptions."
             },
             "16": {
               "forward": {
-                "count": 24,
+                "count": 25,
                 "wins": 13,
-                "losses": 11,
+                "losses": 12,
                 "flat": 0,
-                "net_expectancy_pct": 0.07769564639112042,
-                "win_rate_pct": 54.166666666666664,
+                "net_expectancy_pct": 0.028187820535475527,
+                "win_rate_pct": 52,
                 "win_rate_wilson_95pct": {
-                  "lower": 0.35074553553106635,
-                  "upper": 0.7210894164831857
+                  "lower": 0.334982179531473,
+                  "upper": 0.6996899607103998
                 },
-                "profit_factor": 1.224420667072111,
-                "sum_net_pct": 1.86469551,
-                "median_net_pct": 0.25464736,
+                "profit_factor": 1.0744218772876222,
+                "sum_net_pct": 0.70469551,
+                "median_net_pct": 0.19876915,
                 "worst_net_pct": -1.16,
                 "best_net_pct": 1.34,
-                "sample_equity_compounded_pct": 1.78972761,
-                "sample_max_drawdown_pct": 3.62564602,
+                "sample_equity_compounded_pct": 0.60896677,
+                "sample_max_drawdown_pct": 3.67137075,
                 "risk_warning": "Illustrative equally-sized sequential paper trade sequence, not executable portfolio P/L; overlapping signals and missing funding/slippage are ignored."
               },
               "reference": {
@@ -1754,7 +1754,7 @@
                 "end_utc": "2026-11-29T02:20:00.000Z",
                 "scope": "RETROSPECTIVE_LAST_25PCT_SAME_14_DAY_WINDOW"
               },
-              "difference_pct": 0.21598706196665,
+              "difference_pct": 0.1664792361110051,
               "assessment": "INSUFFICIENT_FORWARD_GROUP_SAMPLE",
               "interpretation": "Exploratory; historical selection and clustered paper trades can invalidate naive confidence assumptions."
             }
@@ -1831,8 +1831,8 @@
         },
         "pullback": {
           "closed": 14,
-          "open": 0,
-          "pending": 1,
+          "open": 1,
+          "pending": 0,
           "expired": 0,
           "unresolved": 0,
           "costs": {
@@ -2134,43 +2134,43 @@
   },
   "pooled_paper_cost_scenarios": {
     "8": {
-      "count": 539,
+      "count": 540,
       "wins": 226,
-      "losses": 313,
+      "losses": 314,
       "flat": 0,
-      "net_expectancy_pct": -0.09005640620185351,
-      "win_rate_pct": 41.929499072356215,
+      "net_expectancy_pct": -0.09188963507925749,
+      "win_rate_pct": 41.851851851851855,
       "win_rate_wilson_95pct": {
-        "lower": 0.3783517772159284,
-        "upper": 0.461380476170695
+        "lower": 0.37762858163966645,
+        "upper": 0.46055959668284513
       },
-      "profit_factor": 0.7207497664488118,
-      "sum_net_pct": -48.54040294,
-      "median_net_pct": -0.09162656,
+      "profit_factor": 0.7162992702744682,
+      "sum_net_pct": -49.62040294,
+      "median_net_pct": -0.09237905,
       "worst_net_pct": -1.08,
       "best_net_pct": 1.42,
-      "sample_equity_compounded_pct": -39.2830699,
-      "sample_max_drawdown_pct": 39.39569863,
+      "sample_equity_compounded_pct": -39.93881274,
+      "sample_max_drawdown_pct": 39.93881274,
       "risk_warning": "Illustrative equally-sized sequential paper trade sequence, not executable portfolio P/L; overlapping signals and missing funding/slippage are ignored."
     },
     "16": {
-      "count": 539,
+      "count": 540,
       "wins": 193,
-      "losses": 346,
+      "losses": 347,
       "flat": 0,
-      "net_expectancy_pct": -0.17005640620185336,
-      "win_rate_pct": 35.80705009276438,
+      "net_expectancy_pct": -0.17188963507925734,
+      "win_rate_pct": 35.74074074074074,
       "win_rate_wilson_95pct": {
-        "lower": 0.31873062207457004,
-        "upper": 0.39941920284673316
+        "lower": 0.3181239159282523,
+        "upper": 0.39870539613614286
       },
-      "profit_factor": 0.5428964293400045,
-      "sum_net_pct": -91.66040294,
-      "median_net_pct": -0.17162656,
+      "profit_factor": 0.539773927206017,
+      "sum_net_pct": -92.82040294,
+      "median_net_pct": -0.17237905,
       "worst_net_pct": -1.16,
       "best_net_pct": 1.34,
-      "sample_equity_compounded_pct": -60.57344114,
-      "sample_max_drawdown_pct": 60.61512719,
+      "sample_equity_compounded_pct": -61.03078923,
+      "sample_max_drawdown_pct": 61.03078923,
       "risk_warning": "Illustrative equally-sized sequential paper trade sequence, not executable portfolio P/L; overlapping signals and missing funding/slippage are ignored."
     }
   },
