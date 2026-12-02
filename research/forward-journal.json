@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-02T02:58:09.130Z",
+  "updated_utc": "2026-12-02T03:40:24.466Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1796179800000,
-      "last_signal_bar_t": 1796179800000,
+      "last_processed_t": 1796182200000,
+      "last_signal_bar_t": 1796182200000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -3485,8 +3485,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1796179800000,
-      "last_signal_bar_t": 1796179800000,
+      "last_processed_t": 1796182200000,
+      "last_signal_bar_t": 1796182200000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -6627,6 +6627,16 @@
             "8": -0.007763062846132596,
             "16": -0.0877630628461326
           }
+        },
+        {
+          "id": "ETH|fusion|1796182200000",
+          "strategy": "fusion",
+          "side": "SHORT",
+          "signal_bar_t": 1796182200000,
+          "observed_at_utc": "2026-12-02T03:39:55.668Z",
+          "entry_t": 1796182800000,
+          "status": "PENDING",
+          "model": "DELAYED_PAPER_ONLY"
         }
       ],
       "gaps": 0,
@@ -6634,8 +6644,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1796179800000,
-      "last_signal_bar_t": 1796179800000,
+      "last_processed_t": 1796182200000,
+      "last_signal_bar_t": 1796182200000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -9959,12 +9969,12 @@
         }
       ],
       "gaps": 0,
-      "missed_runs": 7,
+      "missed_runs": 8,
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1796179800000,
-      "last_signal_bar_t": 1796179800000,
+      "last_processed_t": 1796182200000,
+      "last_signal_bar_t": 1796182200000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
@@ -12673,12 +12683,14 @@
           "signal_bar_t": 1796179800000,
           "observed_at_utc": "2026-12-02T02:58:09.130Z",
           "entry_t": 1796180400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "OPEN",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 0.23804,
+          "entered_at_utc": "2026-12-02T03:00:00.000Z"
         }
       ],
       "gaps": 0,
-      "missed_runs": 11,
+      "missed_runs": 12,
       "unavailable_runs": 0
     }
   }
