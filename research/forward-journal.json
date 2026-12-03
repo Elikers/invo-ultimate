@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-03T11:45:31.611Z",
+  "updated_utc": "2026-12-03T13:43:59.526Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1796298000000,
-      "last_signal_bar_t": 1796298000000,
+      "last_processed_t": 1796304900000,
+      "last_signal_bar_t": 1796304900000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -3598,6 +3598,16 @@
             "8": -1.0799999999999952,
             "16": -1.159999999999995
           }
+        },
+        {
+          "id": "BTC|pullback|1796304900000",
+          "strategy": "pullback",
+          "side": "SHORT",
+          "signal_bar_t": 1796304900000,
+          "observed_at_utc": "2026-12-03T13:43:58.866Z",
+          "entry_t": 1796305500000,
+          "status": "PENDING",
+          "model": "DELAYED_PAPER_ONLY"
         }
       ],
       "gaps": 0,
@@ -3605,8 +3615,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1796298000000,
-      "last_signal_bar_t": 1796298000000,
+      "last_processed_t": 1796304900000,
+      "last_signal_bar_t": 1796304900000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -6874,8 +6884,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1796298000000,
-      "last_signal_bar_t": 1796298000000,
+      "last_processed_t": 1796304900000,
+      "last_signal_bar_t": 1796304900000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -10344,8 +10354,18 @@
           "signal_bar_t": 1796298000000,
           "observed_at_utc": "2026-12-03T11:45:31.171Z",
           "entry_t": 1796298600000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 64.653,
+          "entered_at_utc": "2026-12-03T11:50:00.000Z",
+          "exit": 64.00647000000001,
+          "exit_t": 1796299500000,
+          "reason": "STOP",
+          "gross_pct": -0.9999999999999976,
+          "net_pct": {
+            "8": -1.0799999999999976,
+            "16": -1.1599999999999975
+          }
         }
       ],
       "gaps": 0,
@@ -10353,8 +10373,8 @@
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1796298000000,
-      "last_signal_bar_t": 1796298000000,
+      "last_processed_t": 1796304900000,
+      "last_signal_bar_t": 1796304900000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
