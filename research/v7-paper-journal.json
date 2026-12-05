@@ -2,11 +2,11 @@
   "schema": "invo-v7.3-candidate-paper-1",
   "registered_utc": "2026-11-17T23:57:00.000Z",
   "initialized_utc": "2026-11-18T00:01:16.408Z",
-  "updated_utc": "2026-12-05T02:39:22.744Z",
+  "updated_utc": "2026-12-05T03:06:39.290Z",
   "markets": {
     "JUP": {
-      "last_processed_t": 1796437800000,
-      "last_signal_bar_t": 1796437800000,
+      "last_processed_t": 1796439600000,
+      "last_signal_bar_t": 1796439600000,
       "observations": [
         {
           "id": "JUP|volbreak|BASELINE_FROZEN|1794969900000",
@@ -2040,8 +2040,8 @@
       "gaps": 0
     },
     "SOL": {
-      "last_processed_t": 1796437800000,
-      "last_signal_bar_t": 1796437800000,
+      "last_processed_t": 1796439600000,
+      "last_signal_bar_t": 1796439600000,
       "observations": [
         {
           "id": "SOL|pullback|BASELINE_FROZEN|1795004700000",
@@ -5015,12 +5015,23 @@
           "signal_bar_t": 1796437800000,
           "observed_at_utc": "2026-12-05T02:39:22.744Z",
           "entry_t": 1796438400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 55.358,
+          "entered_at_utc": "2026-12-05T02:40:00.000Z",
+          "exit": 55.91158,
+          "exit_t": 1796439000000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000069,
+          "net_pct": {
+            "8": -1.080000000000007,
+            "16": -1.1600000000000068,
+            "24": -1.2400000000000069
+          }
         },
         {
           "id": "SOL|pullback|CANDIDATE_SHORTER_TIME_EXIT|1796437800000",
@@ -5030,12 +5041,23 @@
           "signal_bar_t": 1796437800000,
           "observed_at_utc": "2026-12-05T02:39:22.744Z",
           "entry_t": 1796438400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 55.358,
+          "entered_at_utc": "2026-12-05T02:40:00.000Z",
+          "exit": 55.91158,
+          "exit_t": 1796439000000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000069,
+          "net_pct": {
+            "8": -1.080000000000007,
+            "16": -1.1600000000000068,
+            "24": -1.2400000000000069
+          }
         },
         {
           "id": "SOL|pullback|CANDIDATE_TIGHTER_STOP|1796437800000",
@@ -5045,12 +5067,23 @@
           "signal_bar_t": 1796437800000,
           "observed_at_utc": "2026-12-05T02:39:22.744Z",
           "entry_t": 1796438400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 55.358,
+          "entered_at_utc": "2026-12-05T02:40:00.000Z",
+          "exit": 55.800864,
+          "exit_t": 1796439000000,
+          "reason": "STOP",
+          "gross_pct": -0.8000000000000004,
+          "net_pct": {
+            "8": -0.8800000000000003,
+            "16": -0.9600000000000004,
+            "24": -1.0400000000000005
+          }
         }
       ],
       "gaps": 0
