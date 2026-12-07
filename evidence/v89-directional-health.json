@@ -1,26 +1,25 @@
 {
   "schema": "invo-v8.9-directional-poll-1",
-  "observed_utc": "2026-12-07T15:05:43.096Z",
+  "observed_utc": "2026-12-07T16:28:51.669Z",
   "observations": [
     {
       "coin": "JUP",
       "strategy": "volbreak",
-      "signal": "LONG",
-      "source_last_completed_bar_t": 1796655600000,
+      "signal": "NONE",
+      "source_last_completed_bar_t": 1796660400000,
       "scored": {
-        "closed_directional_scores": 0,
+        "closed_directional_scores": 1,
         "unresolved": 0
       },
       "added": {
-        "status": "RECORDED_PROSPECTIVELY",
-        "target_close_t": 1796656800000
+        "status": "NO_SIGNAL"
       }
     },
     {
       "coin": "SOL",
       "strategy": "pullback",
       "signal": "NONE",
-      "source_last_completed_bar_t": 1796655600000,
+      "source_last_completed_bar_t": 1796660400000,
       "scored": {
         "closed_directional_scores": 0,
         "unresolved": 0
@@ -35,10 +34,10 @@
   "summary": {
     "schema": "invo-v8.9-directional-summary-1",
     "total_predictions": 45,
-    "scored": 44,
-    "pending": 1,
+    "scored": 45,
+    "pending": 0,
     "unresolved": 0,
-    "mean_directional_score_pct": -0.005407626204849308,
+    "mean_directional_score_pct": -0.027171280317987268,
     "execution_pnl": null,
     "forward_trading_edge_approved": false,
     "disclaimer": "Only future realized close direction relative to previously observed closed-candle reference. No fills, cost treatment or strategy profitability."
