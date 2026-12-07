@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-07T22:37:41.778Z",
+  "updated_utc": "2026-12-07T23:43:48.042Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1796682600000,
-      "last_signal_bar_t": 1796682600000,
+      "last_processed_t": 1796686500000,
+      "last_signal_bar_t": 1796686500000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -4806,10 +4806,18 @@
           "signal_bar_t": 1796680500000,
           "observed_at_utc": "2026-12-07T22:04:09.273Z",
           "entry_t": 1796681100000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 47764,
-          "entered_at_utc": "2026-12-07T22:05:00.000Z"
+          "entered_at_utc": "2026-12-07T22:05:00.000Z",
+          "exit": 47722,
+          "exit_t": 1796684700000,
+          "reason": "TIME",
+          "gross_pct": 0.08793233397537895,
+          "net_pct": {
+            "8": 0.007932333975378944,
+            "16": -0.07206766602462106
+          }
         },
         {
           "id": "BTC|mean|1796680500000",
@@ -4818,10 +4826,18 @@
           "signal_bar_t": 1796680500000,
           "observed_at_utc": "2026-12-07T22:04:09.273Z",
           "entry_t": 1796681100000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 47764,
-          "entered_at_utc": "2026-12-07T22:05:00.000Z"
+          "entered_at_utc": "2026-12-07T22:05:00.000Z",
+          "exit": 47722,
+          "exit_t": 1796684700000,
+          "reason": "TIME",
+          "gross_pct": 0.08793233397537895,
+          "net_pct": {
+            "8": 0.007932333975378944,
+            "16": -0.07206766602462106
+          }
         }
       ],
       "gaps": 0,
@@ -4829,8 +4845,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1796682600000,
-      "last_signal_bar_t": 1796682600000,
+      "last_processed_t": 1796686500000,
+      "last_signal_bar_t": 1796686500000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -9139,10 +9155,18 @@
           "signal_bar_t": 1796680500000,
           "observed_at_utc": "2026-12-07T22:04:09.459Z",
           "entry_t": 1796681100000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 1451,
-          "entered_at_utc": "2026-12-07T22:05:00.000Z"
+          "entered_at_utc": "2026-12-07T22:05:00.000Z",
+          "exit": 1453.3,
+          "exit_t": 1796684700000,
+          "reason": "TIME",
+          "gross_pct": -0.15851137146795,
+          "net_pct": {
+            "8": -0.23851137146794998,
+            "16": -0.31851137146795
+          }
         }
       ],
       "gaps": 0,
@@ -9150,8 +9174,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1796682600000,
-      "last_signal_bar_t": 1796682600000,
+      "last_processed_t": 1796686500000,
+      "last_signal_bar_t": 1796686500000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -13759,8 +13783,8 @@
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1796682600000,
-      "last_signal_bar_t": 1796682600000,
+      "last_processed_t": 1796686500000,
+      "last_signal_bar_t": 1796686500000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
@@ -17849,8 +17873,18 @@
           "signal_bar_t": 1796682600000,
           "observed_at_utc": "2026-12-07T22:37:41.778Z",
           "entry_t": 1796683200000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 0.2003,
+          "entered_at_utc": "2026-12-07T22:40:00.000Z",
+          "exit": 0.20023,
+          "exit_t": 1796686800000,
+          "reason": "TIME",
+          "gross_pct": 0.034947578632059155,
+          "net_pct": {
+            "8": -0.04505242136794085,
+            "16": -0.12505242136794084
+          }
         }
       ],
       "gaps": 0,
