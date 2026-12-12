@@ -1,21 +1,21 @@
 {
   "schema": "invo-v6.3-collector-health-1",
-  "observed_utc": "2026-12-12T02:04:56.705Z",
+  "observed_utc": "2026-12-12T03:32:29.313Z",
   "action_event": "schedule",
-  "action_run_id": "48916917697",
+  "action_run_id": "48925668228",
   "mode": "15-minute poll; not real-time",
   "processed_markets": 4,
   "expected_markets": 4,
-  "expected_completed_candle_t": 1797040800000,
+  "expected_completed_candle_t": 1797046200000,
   "results": {
     "BTC": {
       "status": "OK",
       "initialized": false,
       "new_signals": 0,
-      "closed": 1,
+      "closed": 0,
       "expired": 0,
       "missed": 0,
-      "last_processed_completed_candle_t": 1797040800000
+      "last_processed_completed_candle_t": 1797046200000
     },
     "ETH": {
       "status": "OK",
@@ -24,25 +24,25 @@
       "closed": 0,
       "expired": 0,
       "missed": 0,
-      "last_processed_completed_candle_t": 1797040800000
+      "last_processed_completed_candle_t": 1797046200000
     },
     "SOL": {
-      "status": "OK",
-      "initialized": false,
-      "new_signals": 0,
-      "closed": 2,
-      "expired": 0,
-      "missed": 0,
-      "last_processed_completed_candle_t": 1797040800000
-    },
-    "JUP": {
       "status": "OK",
       "initialized": false,
       "new_signals": 0,
       "closed": 0,
       "expired": 0,
       "missed": 0,
-      "last_processed_completed_candle_t": 1797040800000
+      "last_processed_completed_candle_t": 1797046200000
+    },
+    "JUP": {
+      "status": "OK",
+      "initialized": false,
+      "new_signals": 2,
+      "closed": 0,
+      "expired": 0,
+      "missed": 0,
+      "last_processed_completed_candle_t": 1797046200000
     }
   },
   "note": "A healthy check with zero signals is not a failed collector. Missing scheduled runs are visible as an aging observed_utc timestamp."
