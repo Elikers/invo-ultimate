@@ -1,9 +1,9 @@
 {
   "schema": "invo-v6.5-integrity-risk-1",
-  "created_utc": "2026-12-13T03:08:10.554Z",
-  "historical_diagnosis_utc": "2026-12-13T03:07:10.922Z",
-  "forward_summary_utc": "2026-12-13T03:08:10.542Z",
-  "collector_heartbeat_utc": "2026-12-13T02:30:03.155Z",
+  "created_utc": "2026-12-14T03:04:27.739Z",
+  "historical_diagnosis_utc": "2026-12-14T03:03:05.622Z",
+  "forward_summary_utc": "2026-12-14T03:04:27.725Z",
+  "collector_heartbeat_utc": "2026-12-14T02:33:43.780Z",
   "collector_trigger": "schedule",
   "flags": [],
   "markets": {
@@ -12,26 +12,24 @@
       "strategies": {
         "fusion": {
           "grade": {
-            "status": "HISTORICAL_ROBUSTNESS_SCREEN_FAILED",
+            "status": "INSUFFICIENT_SAMPLES",
             "reasons": [
-              "Middle/last chronological periods fail the positive net edge screen at 8 bps",
-              "Full-window average is not positive at both 8 and 16 bps",
-              "Full-window 16 bps profit factor is not above 1.1"
+              "Needs >=60 historical trades, >=20 middle-period trades and >=20 last-period trades"
             ]
           },
           "risk": {
             "trades": 94,
             "max_consecutive_losses": 9,
             "max_consecutive_wins": 7,
-            "max_unrecovered_trade_streak": 54,
-            "max_drawdown_pct": 9.595806378225003,
-            "worst_drawdown_peak_trade_index": 39,
-            "worst_drawdown_trough_trade_index": 69,
+            "max_unrecovered_trade_streak": 59,
+            "max_drawdown_pct": 9.595806378224996,
+            "worst_drawdown_peak_trade_index": 34,
+            "worst_drawdown_trough_trade_index": 64,
             "assumed_round_trip_cost_bps": 8
           },
           "closed_trades": 94,
-          "net_8bps": -0.02646057589258329,
-          "net_16bps": -0.10646057589258325
+          "net_8bps": -0.011777573871209687,
+          "net_16bps": -0.09177757387120962
         },
         "sweep": {
           "grade": {
@@ -44,18 +42,18 @@
             ]
           },
           "risk": {
-            "trades": 184,
+            "trades": 182,
             "max_consecutive_losses": 12,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 170,
-            "max_drawdown_pct": 26.285533563908675,
-            "worst_drawdown_peak_trade_index": 13,
-            "worst_drawdown_trough_trade_index": 92,
+            "max_unrecovered_trade_streak": 179,
+            "max_drawdown_pct": 26.285533563908682,
+            "worst_drawdown_peak_trade_index": 2,
+            "worst_drawdown_trough_trade_index": 81,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 184,
-          "net_8bps": -0.12675166564299997,
-          "net_16bps": -0.20675166564300004
+          "closed_trades": 182,
+          "net_8bps": -0.11622850342875968,
+          "net_16bps": -0.19622850342875983
         },
         "auction": {
           "grade": {
@@ -65,18 +63,18 @@
             ]
           },
           "risk": {
-            "trades": 22,
+            "trades": 25,
             "max_consecutive_losses": 8,
-            "max_consecutive_wins": 3,
-            "max_unrecovered_trade_streak": 22,
-            "max_drawdown_pct": 8.441495858392933,
-            "worst_drawdown_peak_trade_index": -1,
-            "worst_drawdown_trough_trade_index": 16,
+            "max_consecutive_wins": 2,
+            "max_unrecovered_trade_streak": 23,
+            "max_drawdown_pct": 7.480658958508435,
+            "worst_drawdown_peak_trade_index": 1,
+            "worst_drawdown_trough_trade_index": 13,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 22,
-          "net_8bps": -0.3435065399882627,
-          "net_16bps": -0.4235065399882625
+          "closed_trades": 25,
+          "net_8bps": -0.23979091631836397,
+          "net_16bps": -0.3197909163183639
         },
         "pullback": {
           "grade": {
@@ -88,18 +86,18 @@
             ]
           },
           "risk": {
-            "trades": 134,
+            "trades": 135,
             "max_consecutive_losses": 8,
             "max_consecutive_wins": 6,
-            "max_unrecovered_trade_streak": 79,
-            "max_drawdown_pct": 8.963609929850586,
-            "worst_drawdown_peak_trade_index": 54,
-            "worst_drawdown_trough_trade_index": 133,
+            "max_unrecovered_trade_streak": 89,
+            "max_drawdown_pct": 9.337100602054258,
+            "worst_drawdown_peak_trade_index": 45,
+            "worst_drawdown_trough_trade_index": 132,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 134,
-          "net_8bps": -0.00637680640230512,
-          "net_16bps": -0.08637680640230505
+          "closed_trades": 135,
+          "net_8bps": -0.010680442113045424,
+          "net_16bps": -0.09068044211304536
         },
         "volbreak": {
           "grade": {
@@ -114,15 +112,15 @@
             "trades": 150,
             "max_consecutive_losses": 9,
             "max_consecutive_wins": 4,
-            "max_unrecovered_trade_streak": 86,
-            "max_drawdown_pct": 9.16638308638295,
-            "worst_drawdown_peak_trade_index": 63,
-            "worst_drawdown_trough_trade_index": 80,
+            "max_unrecovered_trade_streak": 97,
+            "max_drawdown_pct": 9.166383086382943,
+            "worst_drawdown_peak_trade_index": 52,
+            "worst_drawdown_trough_trade_index": 69,
             "assumed_round_trip_cost_bps": 8
           },
           "closed_trades": 150,
-          "net_8bps": -0.03219047945809793,
-          "net_16bps": -0.11219047945809786
+          "net_8bps": 0.0009018698090035245,
+          "net_16bps": -0.07909813019099643
         },
         "mean": {
           "grade": {
@@ -135,18 +133,18 @@
             ]
           },
           "risk": {
-            "trades": 214,
+            "trades": 215,
             "max_consecutive_losses": 10,
             "max_consecutive_wins": 7,
-            "max_unrecovered_trade_streak": 176,
-            "max_drawdown_pct": 23.661329779114023,
-            "worst_drawdown_peak_trade_index": 37,
-            "worst_drawdown_trough_trade_index": 123,
+            "max_unrecovered_trade_streak": 188,
+            "max_drawdown_pct": 25.119436397123042,
+            "worst_drawdown_peak_trade_index": 26,
+            "worst_drawdown_trough_trade_index": 212,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 214,
-          "net_8bps": -0.10685294244146264,
-          "net_16bps": -0.1868529424414626
+          "closed_trades": 215,
+          "net_8bps": -0.10784825101238145,
+          "net_16bps": -0.18784825101238156
         },
         "strict": {
           "grade": {
@@ -156,18 +154,18 @@
             ]
           },
           "risk": {
-            "trades": 55,
+            "trades": 58,
             "max_consecutive_losses": 4,
             "max_consecutive_wins": 4,
-            "max_unrecovered_trade_streak": 28,
+            "max_unrecovered_trade_streak": 31,
             "max_drawdown_pct": 4.950996794314264,
             "worst_drawdown_peak_trade_index": 26,
             "worst_drawdown_trough_trade_index": 39,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 55,
-          "net_8bps": 0.08601530602937786,
-          "net_16bps": 0.006015306029377957
+          "closed_trades": 58,
+          "net_8bps": 0.08220474856892106,
+          "net_16bps": 0.002204748568921157
         }
       }
     },
@@ -182,18 +180,18 @@
             ]
           },
           "risk": {
-            "trades": 75,
+            "trades": 81,
             "max_consecutive_losses": 7,
             "max_consecutive_wins": 5,
             "max_unrecovered_trade_streak": 24,
-            "max_drawdown_pct": 4.675487878603172,
-            "worst_drawdown_peak_trade_index": 1,
-            "worst_drawdown_trough_trade_index": 8,
+            "max_drawdown_pct": 4.675487878603187,
+            "worst_drawdown_peak_trade_index": 0,
+            "worst_drawdown_trough_trade_index": 7,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 75,
-          "net_8bps": 0.10833077033132886,
-          "net_16bps": 0.028330770331328883
+          "closed_trades": 81,
+          "net_8bps": 0.08640996900078701,
+          "net_16bps": 0.006409969000787038
         },
         "sweep": {
           "grade": {
@@ -206,18 +204,18 @@
             ]
           },
           "risk": {
-            "trades": 181,
+            "trades": 185,
             "max_consecutive_losses": 12,
             "max_consecutive_wins": 7,
-            "max_unrecovered_trade_streak": 166,
-            "max_drawdown_pct": 18.009678096959664,
-            "worst_drawdown_peak_trade_index": 14,
-            "worst_drawdown_trough_trade_index": 135,
+            "max_unrecovered_trade_streak": 178,
+            "max_drawdown_pct": 18.35513886803113,
+            "worst_drawdown_peak_trade_index": 6,
+            "worst_drawdown_trough_trade_index": 174,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 181,
-          "net_8bps": -0.10110902137381413,
-          "net_16bps": -0.18110902137381393
+          "closed_trades": 185,
+          "net_8bps": -0.09743608299667231,
+          "net_16bps": -0.1774360829966723
         },
         "auction": {
           "grade": {
@@ -227,18 +225,18 @@
             ]
           },
           "risk": {
-            "trades": 40,
-            "max_consecutive_losses": 5,
+            "trades": 39,
+            "max_consecutive_losses": 8,
             "max_consecutive_wins": 4,
-            "max_unrecovered_trade_streak": 28,
-            "max_drawdown_pct": 10.709957102962475,
-            "worst_drawdown_peak_trade_index": 11,
-            "worst_drawdown_trough_trade_index": 39,
+            "max_unrecovered_trade_streak": 32,
+            "max_drawdown_pct": 12.299682789258815,
+            "worst_drawdown_peak_trade_index": 6,
+            "worst_drawdown_trough_trade_index": 38,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 40,
-          "net_8bps": -0.2502095270087175,
-          "net_16bps": -0.3302095270087174
+          "closed_trades": 39,
+          "net_8bps": -0.3114638565324572,
+          "net_16bps": -0.39146385653245713
         },
         "pullback": {
           "grade": {
@@ -251,18 +249,18 @@
             ]
           },
           "risk": {
-            "trades": 135,
+            "trades": 137,
             "max_consecutive_losses": 6,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 133,
-            "max_drawdown_pct": 14.189726485278,
-            "worst_drawdown_peak_trade_index": 1,
-            "worst_drawdown_trough_trade_index": 133,
+            "max_unrecovered_trade_streak": 137,
+            "max_drawdown_pct": 12.802500412673757,
+            "worst_drawdown_peak_trade_index": -1,
+            "worst_drawdown_trough_trade_index": 125,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 135,
-          "net_8bps": -0.0975406433544852,
-          "net_16bps": -0.17754064335448508
+          "closed_trades": 137,
+          "net_8bps": -0.0940256589134539,
+          "net_16bps": -0.17402565891345373
         },
         "volbreak": {
           "grade": {
@@ -274,18 +272,18 @@
             ]
           },
           "risk": {
-            "trades": 127,
+            "trades": 126,
             "max_consecutive_losses": 6,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 101,
-            "max_drawdown_pct": 9.322321389448474,
-            "worst_drawdown_peak_trade_index": -1,
-            "worst_drawdown_trough_trade_index": 32,
+            "max_unrecovered_trade_streak": 33,
+            "max_drawdown_pct": 6.436508889392551,
+            "worst_drawdown_peak_trade_index": 0,
+            "worst_drawdown_trough_trade_index": 22,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 127,
-          "net_8bps": -0.014230375233287745,
-          "net_16bps": -0.09423037523328771
+          "closed_trades": 126,
+          "net_8bps": 0.008192669122508546,
+          "net_16bps": -0.0718073308774914
         },
         "mean": {
           "grade": {
@@ -298,18 +296,18 @@
             ]
           },
           "risk": {
-            "trades": 199,
+            "trades": 202,
             "max_consecutive_losses": 8,
             "max_consecutive_wins": 7,
-            "max_unrecovered_trade_streak": 196,
-            "max_drawdown_pct": 27.75174283651092,
-            "worst_drawdown_peak_trade_index": 2,
-            "worst_drawdown_trough_trade_index": 123,
+            "max_unrecovered_trade_streak": 177,
+            "max_drawdown_pct": 27.497432496526635,
+            "worst_drawdown_peak_trade_index": 24,
+            "worst_drawdown_trough_trade_index": 111,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 199,
-          "net_8bps": -0.12574697104512744,
-          "net_16bps": -0.2057469710451274
+          "closed_trades": 202,
+          "net_8bps": -0.11928504457202684,
+          "net_16bps": -0.19928504457202662
         },
         "strict": {
           "grade": {
@@ -319,18 +317,18 @@
             ]
           },
           "risk": {
-            "trades": 32,
+            "trades": 33,
             "max_consecutive_losses": 3,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 10,
-            "max_drawdown_pct": 3.2692005532848354,
-            "worst_drawdown_peak_trade_index": 21,
-            "worst_drawdown_trough_trade_index": 31,
+            "max_unrecovered_trade_streak": 13,
+            "max_drawdown_pct": 3.2692005532848314,
+            "worst_drawdown_peak_trade_index": 19,
+            "worst_drawdown_trough_trade_index": 29,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 32,
-          "net_8bps": 0.13309670006447355,
-          "net_16bps": 0.05309670006447365
+          "closed_trades": 33,
+          "net_8bps": 0.17304499275781543,
+          "net_16bps": 0.09304499275781564
         }
       }
     },
@@ -345,18 +343,18 @@
             ]
           },
           "risk": {
-            "trades": 74,
-            "max_consecutive_losses": 7,
+            "trades": 75,
+            "max_consecutive_losses": 6,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 31,
-            "max_drawdown_pct": 6.302324928210301,
-            "worst_drawdown_peak_trade_index": -1,
-            "worst_drawdown_trough_trade_index": 12,
+            "max_unrecovered_trade_streak": 33,
+            "max_drawdown_pct": 4.773392231551891,
+            "worst_drawdown_peak_trade_index": 41,
+            "worst_drawdown_trough_trade_index": 74,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 74,
-          "net_8bps": 0.02856521036430308,
-          "net_16bps": -0.05143478963569687
+          "closed_trades": 75,
+          "net_8bps": 0.034533804010051225,
+          "net_16bps": -0.04546619598994874
         },
         "sweep": {
           "grade": {
@@ -369,18 +367,18 @@
             ]
           },
           "risk": {
-            "trades": 203,
+            "trades": 201,
             "max_consecutive_losses": 13,
-            "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 202,
-            "max_drawdown_pct": 31.563084351819807,
-            "worst_drawdown_peak_trade_index": 0,
-            "worst_drawdown_trough_trade_index": 199,
+            "max_consecutive_wins": 6,
+            "max_unrecovered_trade_streak": 196,
+            "max_drawdown_pct": 29.279895351239503,
+            "worst_drawdown_peak_trade_index": 4,
+            "worst_drawdown_trough_trade_index": 185,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 203,
-          "net_8bps": -0.18221467064936958,
-          "net_16bps": -0.26221467064936943
+          "closed_trades": 201,
+          "net_8bps": -0.15166851421749222,
+          "net_16bps": -0.23166851421749213
         },
         "auction": {
           "grade": {
@@ -393,15 +391,15 @@
             "trades": 32,
             "max_consecutive_losses": 6,
             "max_consecutive_wins": 3,
-            "max_unrecovered_trade_streak": 26,
-            "max_drawdown_pct": 4.375085267960481,
-            "worst_drawdown_peak_trade_index": 5,
-            "worst_drawdown_trough_trade_index": 15,
+            "max_unrecovered_trade_streak": 32,
+            "max_drawdown_pct": 4.375085267960488,
+            "worst_drawdown_peak_trade_index": -1,
+            "worst_drawdown_trough_trade_index": 9,
             "assumed_round_trip_cost_bps": 8
           },
           "closed_trades": 32,
-          "net_8bps": -0.06544777170888967,
-          "net_16bps": -0.14544777170888964
+          "net_8bps": -0.10746697121691715,
+          "net_16bps": -0.18746697121691713
         },
         "pullback": {
           "grade": {
@@ -413,40 +411,41 @@
             ]
           },
           "risk": {
-            "trades": 139,
+            "trades": 145,
             "max_consecutive_losses": 9,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 49,
-            "max_drawdown_pct": 7.271582211577286,
-            "worst_drawdown_peak_trade_index": 0,
-            "worst_drawdown_trough_trade_index": 34,
+            "max_unrecovered_trade_streak": 51,
+            "max_drawdown_pct": 6.5147025616933485,
+            "worst_drawdown_peak_trade_index": 3,
+            "worst_drawdown_trough_trade_index": 28,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 139,
-          "net_8bps": -0.009580168715657499,
-          "net_16bps": -0.08958016871565753
+          "closed_trades": 145,
+          "net_8bps": 0.005547809460290023,
+          "net_16bps": -0.07445219053970994
         },
         "volbreak": {
           "grade": {
             "status": "HISTORICAL_ROBUSTNESS_SCREEN_FAILED",
             "reasons": [
+              "Middle/last chronological periods fail the positive net edge screen at 8 bps",
               "Full-window average is not positive at both 8 and 16 bps",
               "Full-window 16 bps profit factor is not above 1.1"
             ]
           },
           "risk": {
             "trades": 137,
-            "max_consecutive_losses": 7,
+            "max_consecutive_losses": 8,
             "max_consecutive_wins": 4,
-            "max_unrecovered_trade_streak": 131,
-            "max_drawdown_pct": 11.631948629510646,
-            "worst_drawdown_peak_trade_index": 5,
-            "worst_drawdown_trough_trade_index": 98,
+            "max_unrecovered_trade_streak": 137,
+            "max_drawdown_pct": 10.003139995543398,
+            "worst_drawdown_peak_trade_index": -1,
+            "worst_drawdown_trough_trade_index": 88,
             "assumed_round_trip_cost_bps": 8
           },
           "closed_trades": 137,
-          "net_8bps": -0.027340795470029464,
-          "net_16bps": -0.10734079547002938
+          "net_8bps": -0.044424237333832876,
+          "net_16bps": -0.1244242373338329
         },
         "mean": {
           "grade": {
@@ -462,15 +461,15 @@
             "trades": 211,
             "max_consecutive_losses": 11,
             "max_consecutive_wins": 6,
-            "max_unrecovered_trade_streak": 175,
-            "max_drawdown_pct": 34.97587220804507,
-            "worst_drawdown_peak_trade_index": 35,
+            "max_unrecovered_trade_streak": 188,
+            "max_drawdown_pct": 35.91683555304453,
+            "worst_drawdown_peak_trade_index": 22,
             "worst_drawdown_trough_trade_index": 210,
             "assumed_round_trip_cost_bps": 8
           },
           "closed_trades": 211,
-          "net_8bps": -0.19301119841925368,
-          "net_16bps": -0.27301119841925353
+          "net_8bps": -0.18758923299180236,
+          "net_16bps": -0.2675892329918022
         },
         "strict": {
           "grade": {
@@ -480,18 +479,18 @@
             ]
           },
           "risk": {
-            "trades": 40,
+            "trades": 39,
             "max_consecutive_losses": 6,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 23,
-            "max_drawdown_pct": 5.366525981500908,
-            "worst_drawdown_peak_trade_index": 16,
-            "worst_drawdown_trough_trade_index": 34,
+            "max_unrecovered_trade_streak": 24,
+            "max_drawdown_pct": 5.495871148910767,
+            "worst_drawdown_peak_trade_index": 14,
+            "worst_drawdown_trough_trade_index": 38,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 40,
-          "net_8bps": 0.10319606987020084,
-          "net_16bps": 0.023196069870200935
+          "closed_trades": 39,
+          "net_8bps": 0.10554869736395756,
+          "net_16bps": 0.0255486973639577
         }
       }
     },
@@ -500,49 +499,48 @@
       "strategies": {
         "fusion": {
           "grade": {
-            "status": "HISTORICAL_ROBUSTNESS_SCREEN_FAILED",
+            "status": "INSUFFICIENT_SAMPLES",
             "reasons": [
-              "Middle/last chronological periods fail the positive net edge screen at 8 bps",
-              "Full-window average is not positive at both 8 and 16 bps",
-              "Full-window 16 bps profit factor is not above 1.1"
+              "Needs >=60 historical trades, >=20 middle-period trades and >=20 last-period trades"
             ]
           },
           "risk": {
-            "trades": 88,
+            "trades": 86,
             "max_consecutive_losses": 5,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 41,
-            "max_drawdown_pct": 7.648067959669921,
-            "worst_drawdown_peak_trade_index": 46,
-            "worst_drawdown_trough_trade_index": 85,
+            "max_unrecovered_trade_streak": 43,
+            "max_drawdown_pct": 7.648067959669961,
+            "worst_drawdown_peak_trade_index": 42,
+            "worst_drawdown_trough_trade_index": 81,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 88,
-          "net_8bps": 0.07521641944137035,
-          "net_16bps": -0.004783580558629524
+          "closed_trades": 86,
+          "net_8bps": 0.08554419383889827,
+          "net_16bps": 0.005544193838898368
         },
         "sweep": {
           "grade": {
             "status": "HISTORICAL_ROBUSTNESS_SCREEN_FAILED",
             "reasons": [
+              "Middle/last chronological periods fail the positive net edge screen at 8 bps",
               "Full-window average is not positive at both 8 and 16 bps",
               "Full-window 16 bps profit factor is not above 1.1",
               "Full-window 16 bps drawdown is not below 20%"
             ]
           },
           "risk": {
-            "trades": 202,
+            "trades": 199,
             "max_consecutive_losses": 6,
             "max_consecutive_wins": 7,
-            "max_unrecovered_trade_streak": 195,
-            "max_drawdown_pct": 18.59261006176149,
-            "worst_drawdown_peak_trade_index": 6,
-            "worst_drawdown_trough_trade_index": 110,
+            "max_unrecovered_trade_streak": 188,
+            "max_drawdown_pct": 16.54548929621238,
+            "worst_drawdown_peak_trade_index": 10,
+            "worst_drawdown_trough_trade_index": 98,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 202,
-          "net_8bps": -0.018445148690688223,
-          "net_16bps": -0.09844514869068821
+          "closed_trades": 199,
+          "net_8bps": -0.03519213280113478,
+          "net_16bps": -0.11519213280113481
         },
         "auction": {
           "grade": {
@@ -552,18 +550,18 @@
             ]
           },
           "risk": {
-            "trades": 33,
+            "trades": 29,
             "max_consecutive_losses": 10,
             "max_consecutive_wins": 4,
             "max_unrecovered_trade_streak": 24,
-            "max_drawdown_pct": 11.393892359859029,
-            "worst_drawdown_peak_trade_index": 8,
-            "worst_drawdown_trough_trade_index": 27,
+            "max_drawdown_pct": 11.393892359859036,
+            "worst_drawdown_peak_trade_index": 4,
+            "worst_drawdown_trough_trade_index": 23,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 33,
-          "net_8bps": -0.15211236631717862,
-          "net_16bps": -0.23211236631717855
+          "closed_trades": 29,
+          "net_8bps": -0.19467738844127258,
+          "net_16bps": -0.2746773884412725
         },
         "pullback": {
           "grade": {
@@ -576,18 +574,18 @@
             ]
           },
           "risk": {
-            "trades": 134,
+            "trades": 130,
             "max_consecutive_losses": 7,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 129,
-            "max_drawdown_pct": 15.02914715758626,
-            "worst_drawdown_peak_trade_index": 4,
-            "worst_drawdown_trough_trade_index": 128,
+            "max_unrecovered_trade_streak": 127,
+            "max_drawdown_pct": 12.010257740529404,
+            "worst_drawdown_peak_trade_index": 2,
+            "worst_drawdown_trough_trade_index": 129,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 134,
-          "net_8bps": -0.09796982971697446,
-          "net_16bps": -0.17796982971697428
+          "closed_trades": 130,
+          "net_8bps": -0.08397465413472827,
+          "net_16bps": -0.16397465413472825
         },
         "volbreak": {
           "grade": {
@@ -599,18 +597,18 @@
             ]
           },
           "risk": {
-            "trades": 111,
+            "trades": 110,
             "max_consecutive_losses": 4,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 50,
-            "max_drawdown_pct": 8.726153686853678,
-            "worst_drawdown_peak_trade_index": 60,
-            "worst_drawdown_trough_trade_index": 110,
+            "max_unrecovered_trade_streak": 55,
+            "max_drawdown_pct": 10.50199536490239,
+            "worst_drawdown_peak_trade_index": 54,
+            "worst_drawdown_trough_trade_index": 109,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 111,
-          "net_8bps": 0.0012018150819516052,
-          "net_16bps": -0.07879818491804837
+          "closed_trades": 110,
+          "net_8bps": -0.0025582062250354724,
+          "net_16bps": -0.08255820622503544
         },
         "mean": {
           "grade": {
@@ -623,18 +621,18 @@
             ]
           },
           "risk": {
-            "trades": 199,
+            "trades": 194,
             "max_consecutive_losses": 8,
             "max_consecutive_wins": 8,
-            "max_unrecovered_trade_streak": 186,
-            "max_drawdown_pct": 16.1677808086199,
-            "worst_drawdown_peak_trade_index": 12,
-            "worst_drawdown_trough_trade_index": 110,
+            "max_unrecovered_trade_streak": 194,
+            "max_drawdown_pct": 16.167780808619845,
+            "worst_drawdown_peak_trade_index": -1,
+            "worst_drawdown_trough_trade_index": 97,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 199,
-          "net_8bps": -0.040396237723408675,
-          "net_16bps": -0.12039623772340857
+          "closed_trades": 194,
+          "net_8bps": -0.05864066813560818,
+          "net_16bps": -0.13864066813560802
         },
         "strict": {
           "grade": {
@@ -644,18 +642,18 @@
             ]
           },
           "risk": {
-            "trades": 39,
+            "trades": 41,
             "max_consecutive_losses": 5,
             "max_consecutive_wins": 5,
-            "max_unrecovered_trade_streak": 17,
-            "max_drawdown_pct": 7.069586140054578,
+            "max_unrecovered_trade_streak": 19,
+            "max_drawdown_pct": 7.520557463507278,
             "worst_drawdown_peak_trade_index": 21,
-            "worst_drawdown_trough_trade_index": 38,
+            "worst_drawdown_trough_trade_index": 39,
             "assumed_round_trip_cost_bps": 8
           },
-          "closed_trades": 39,
-          "net_8bps": 0.04266315354185467,
-          "net_16bps": -0.037336846458145244
+          "closed_trades": 41,
+          "net_8bps": 0.0633801093346431,
+          "net_16bps": -0.016619890665356817
         }
       }
     }
