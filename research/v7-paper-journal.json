@@ -2,11 +2,11 @@
   "schema": "invo-v7.3-candidate-paper-1",
   "registered_utc": "2026-11-17T23:57:00.000Z",
   "initialized_utc": "2026-11-18T00:01:16.408Z",
-  "updated_utc": "2026-12-14T19:56:19.454Z",
+  "updated_utc": "2026-12-14T21:17:10.053Z",
   "markets": {
     "JUP": {
-      "last_processed_t": 1797277800000,
-      "last_signal_bar_t": 1797277800000,
+      "last_processed_t": 1797282600000,
+      "last_signal_bar_t": 1797282600000,
       "observations": [
         {
           "id": "JUP|volbreak|BASELINE_FROZEN|1794969900000",
@@ -2746,12 +2746,23 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.124Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19399,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 0.19186,
+          "exit_t": 1797282000000,
+          "reason": "TIME",
+          "gross_pct": 1.0979947419970066,
+          "net_pct": {
+            "8": 1.0179947419970066,
+            "16": 0.9379947419970066,
+            "24": 0.8579947419970066
+          }
         },
         {
           "id": "JUP|volbreak|CANDIDATE_SHORTER_TIME_EXIT|1797277800000",
@@ -2761,12 +2772,23 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.124Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19399,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 0.19153,
+          "exit_t": 1797280800000,
+          "reason": "TIME",
+          "gross_pct": 1.2681066034331616,
+          "net_pct": {
+            "8": 1.1881066034331615,
+            "16": 1.1081066034331617,
+            "24": 1.0281066034331616
+          }
         },
         {
           "id": "JUP|volbreak|CANDIDATE_TIGHTER_STOP|1797277800000",
@@ -2776,19 +2798,30 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.124Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19399,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 0.19186,
+          "exit_t": 1797282000000,
+          "reason": "TIME",
+          "gross_pct": 1.0979947419970066,
+          "net_pct": {
+            "8": 1.0179947419970066,
+            "16": 0.9379947419970066,
+            "24": 0.8579947419970066
+          }
         }
       ],
       "gaps": 0
     },
     "SOL": {
-      "last_processed_t": 1797277800000,
-      "last_signal_bar_t": 1797277800000,
+      "last_processed_t": 1797282600000,
+      "last_signal_bar_t": 1797282600000,
       "observations": [
         {
           "id": "SOL|pullback|BASELINE_FROZEN|1795004700000",
@@ -6932,12 +6965,23 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.454Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 57.067,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 56.443,
+          "exit_t": 1797282000000,
+          "reason": "TIME",
+          "gross_pct": 1.0934515569418444,
+          "net_pct": {
+            "8": 1.0134515569418443,
+            "16": 0.9334515569418443,
+            "24": 0.8534515569418444
+          }
         },
         {
           "id": "SOL|pullback|CANDIDATE_SHORTER_TIME_EXIT|1797277800000",
@@ -6947,12 +6991,23 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.454Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 57.067,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 56.508,
+          "exit_t": 1797280800000,
+          "reason": "TIME",
+          "gross_pct": 0.9795503530937275,
+          "net_pct": {
+            "8": 0.8995503530937276,
+            "16": 0.8195503530937275,
+            "24": 0.7395503530937275
+          }
         },
         {
           "id": "SOL|pullback|CANDIDATE_TIGHTER_STOP|1797277800000",
@@ -6962,12 +7017,23 @@
           "signal_bar_t": 1797277800000,
           "observed_at_utc": "2026-12-14T19:56:19.454Z",
           "entry_t": 1797278400000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 57.067,
+          "entered_at_utc": "2026-12-14T20:00:00.000Z",
+          "exit": 56.443,
+          "exit_t": 1797282000000,
+          "reason": "TIME",
+          "gross_pct": 1.0934515569418444,
+          "net_pct": {
+            "8": 1.0134515569418443,
+            "16": 0.9334515569418443,
+            "24": 0.8534515569418444
+          }
         }
       ],
       "gaps": 0
