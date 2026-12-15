@@ -2,11 +2,11 @@
   "schema": "invo-v7.3-candidate-paper-1",
   "registered_utc": "2026-11-17T23:57:00.000Z",
   "initialized_utc": "2026-11-18T00:01:16.408Z",
-  "updated_utc": "2026-12-15T23:21:46.643Z",
+  "updated_utc": "2026-12-15T23:58:23.083Z",
   "markets": {
     "JUP": {
-      "last_processed_t": 1797376500000,
-      "last_signal_bar_t": 1797376500000,
+      "last_processed_t": 1797378600000,
+      "last_signal_bar_t": 1797378600000,
       "observations": [
         {
           "id": "JUP|volbreak|BASELINE_FROZEN|1794969900000",
@@ -2902,12 +2902,14 @@
           "signal_bar_t": 1797376500000,
           "observed_at_utc": "2026-12-15T23:21:46.496Z",
           "entry_t": 1797377100000,
-          "status": "PENDING",
+          "status": "OPEN",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.18129,
+          "entered_at_utc": "2026-12-15T23:25:00.000Z"
         },
         {
           "id": "JUP|volbreak|CANDIDATE_SHORTER_TIME_EXIT|1797376500000",
@@ -2917,12 +2919,14 @@
           "signal_bar_t": 1797376500000,
           "observed_at_utc": "2026-12-15T23:21:46.496Z",
           "entry_t": 1797377100000,
-          "status": "PENDING",
+          "status": "OPEN",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.18129,
+          "entered_at_utc": "2026-12-15T23:25:00.000Z"
         },
         {
           "id": "JUP|volbreak|CANDIDATE_TIGHTER_STOP|1797376500000",
@@ -2932,19 +2936,21 @@
           "signal_bar_t": 1797376500000,
           "observed_at_utc": "2026-12-15T23:21:46.496Z",
           "entry_t": 1797377100000,
-          "status": "PENDING",
+          "status": "OPEN",
           "side": "SHORT",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.18129,
+          "entered_at_utc": "2026-12-15T23:25:00.000Z"
         }
       ],
       "gaps": 0
     },
     "SOL": {
-      "last_processed_t": 1797376500000,
-      "last_signal_bar_t": 1797376500000,
+      "last_processed_t": 1797378600000,
+      "last_signal_bar_t": 1797378600000,
       "observations": [
         {
           "id": "SOL|pullback|BASELINE_FROZEN|1795004700000",
