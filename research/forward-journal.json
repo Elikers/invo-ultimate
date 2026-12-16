@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-16T22:22:01.338Z",
+  "updated_utc": "2026-12-16T22:56:59.378Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1797459300000,
-      "last_signal_bar_t": 1797459300000,
+      "last_processed_t": 1797461400000,
+      "last_signal_bar_t": 1797461400000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -6498,6 +6498,16 @@
             "8": 0.9190309630381617,
             "16": 0.8390309630381616
           }
+        },
+        {
+          "id": "BTC|volbreak|1797461400000",
+          "strategy": "volbreak",
+          "side": "SHORT",
+          "signal_bar_t": 1797461400000,
+          "observed_at_utc": "2026-12-16T22:56:58.620Z",
+          "entry_t": 1797462000000,
+          "status": "PENDING",
+          "model": "DELAYED_PAPER_ONLY"
         }
       ],
       "gaps": 0,
@@ -6505,8 +6515,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1797459300000,
-      "last_signal_bar_t": 1797459300000,
+      "last_processed_t": 1797461400000,
+      "last_signal_bar_t": 1797461400000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -12275,10 +12285,18 @@
           "signal_bar_t": 1797456900000,
           "observed_at_utc": "2026-12-16T21:42:31.744Z",
           "entry_t": 1797457500000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 1350.8,
-          "entered_at_utc": "2026-12-16T21:45:00.000Z"
+          "entered_at_utc": "2026-12-16T21:45:00.000Z",
+          "exit": 1358.3,
+          "exit_t": 1797461100000,
+          "reason": "TIME",
+          "gross_pct": 0.5552265324252295,
+          "net_pct": {
+            "8": 0.47522653242522944,
+            "16": 0.3952265324252294
+          }
         }
       ],
       "gaps": 0,
@@ -12286,8 +12304,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1797459300000,
-      "last_signal_bar_t": 1797459300000,
+      "last_processed_t": 1797461400000,
+      "last_signal_bar_t": 1797461400000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -18476,8 +18494,10 @@
           "signal_bar_t": 1797459300000,
           "observed_at_utc": "2026-12-16T22:22:01.167Z",
           "entry_t": 1797459900000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "OPEN",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 54.268,
+          "entered_at_utc": "2026-12-16T22:25:00.000Z"
         },
         {
           "id": "SOL|mean|1797459300000",
@@ -18486,8 +18506,10 @@
           "signal_bar_t": 1797459300000,
           "observed_at_utc": "2026-12-16T22:22:01.167Z",
           "entry_t": 1797459900000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "OPEN",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 54.268,
+          "entered_at_utc": "2026-12-16T22:25:00.000Z"
         }
       ],
       "gaps": 0,
@@ -18495,8 +18517,8 @@
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1797459300000,
-      "last_signal_bar_t": 1797459300000,
+      "last_processed_t": 1797461400000,
+      "last_signal_bar_t": 1797461400000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
@@ -23865,10 +23887,18 @@
           "signal_bar_t": 1797456900000,
           "observed_at_utc": "2026-12-16T21:42:32.211Z",
           "entry_t": 1797457500000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 0.18008,
-          "entered_at_utc": "2026-12-16T21:45:00.000Z"
+          "entered_at_utc": "2026-12-16T21:45:00.000Z",
+          "exit": 0.1809,
+          "exit_t": 1797461100000,
+          "reason": "TIME",
+          "gross_pct": 0.4553531763660679,
+          "net_pct": {
+            "8": 0.3753531763660679,
+            "16": 0.29535317636606795
+          }
         }
       ],
       "gaps": 0,
