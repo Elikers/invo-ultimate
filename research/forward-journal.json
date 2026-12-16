@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-16T15:19:52.016Z",
+  "updated_utc": "2026-12-16T15:59:40.427Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1797433800000,
-      "last_signal_bar_t": 1797433800000,
+      "last_processed_t": 1797436200000,
+      "last_signal_bar_t": 1797436200000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -6266,10 +6266,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.246Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 43425,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 43068,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.8221070811744388,
+          "net_pct": {
+            "8": 0.7421070811744388,
+            "16": 0.6621070811744387
+          }
         },
         {
           "id": "BTC|volbreak|1797430800000",
@@ -6278,10 +6286,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.246Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 43425,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 43068,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.8221070811744388,
+          "net_pct": {
+            "8": 0.7421070811744388,
+            "16": 0.6621070811744387
+          }
         },
         {
           "id": "BTC|strict|1797430800000",
@@ -6290,10 +6306,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.246Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 43425,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 43068,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.8221070811744388,
+          "net_pct": {
+            "8": 0.7421070811744388,
+            "16": 0.6621070811744387
+          }
         },
         {
           "id": "BTC|sweep|1797433800000",
@@ -6302,8 +6326,18 @@
           "signal_bar_t": 1797433800000,
           "observed_at_utc": "2026-12-16T15:19:50.897Z",
           "entry_t": 1797434400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 43122,
+          "entered_at_utc": "2026-12-16T15:20:00.000Z",
+          "exit": 42690.78,
+          "exit_t": 1797435900000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000027,
+          "net_pct": {
+            "8": -1.0800000000000027,
+            "16": -1.1600000000000026
+          }
         },
         {
           "id": "BTC|mean|1797433800000",
@@ -6312,8 +6346,18 @@
           "signal_bar_t": 1797433800000,
           "observed_at_utc": "2026-12-16T15:19:50.897Z",
           "entry_t": 1797434400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 43122,
+          "entered_at_utc": "2026-12-16T15:20:00.000Z",
+          "exit": 42690.78,
+          "exit_t": 1797435900000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000027,
+          "net_pct": {
+            "8": -1.0800000000000027,
+            "16": -1.1600000000000026
+          }
         }
       ],
       "gaps": 0,
@@ -6321,8 +6365,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1797433800000,
-      "last_signal_bar_t": 1797433800000,
+      "last_processed_t": 1797436200000,
+      "last_signal_bar_t": 1797436200000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -11931,10 +11975,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.438Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 1341.2,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 1321.082,
+          "exit_t": 1797435000000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999953,
+          "net_pct": {
+            "8": 1.4199999999999953,
+            "16": 1.3399999999999954
+          }
         },
         {
           "id": "ETH|volbreak|1797430800000",
@@ -11943,10 +11995,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.438Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 1341.2,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 1321.082,
+          "exit_t": 1797435000000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999953,
+          "net_pct": {
+            "8": 1.4199999999999953,
+            "16": 1.3399999999999954
+          }
         },
         {
           "id": "ETH|strict|1797430800000",
@@ -11955,10 +12015,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.438Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 1341.2,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 1321.082,
+          "exit_t": 1797435000000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999953,
+          "net_pct": {
+            "8": 1.4199999999999953,
+            "16": 1.3399999999999954
+          }
         },
         {
           "id": "ETH|sweep|1797433800000",
@@ -11967,8 +12035,18 @@
           "signal_bar_t": 1797433800000,
           "observed_at_utc": "2026-12-16T15:19:51.069Z",
           "entry_t": 1797434400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 1325.6,
+          "entered_at_utc": "2026-12-16T15:20:00.000Z",
+          "exit": 1312.3439999999998,
+          "exit_t": 1797435600000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000064,
+          "net_pct": {
+            "8": -1.0800000000000065,
+            "16": -1.1600000000000064
+          }
         },
         {
           "id": "ETH|mean|1797433800000",
@@ -11977,8 +12055,18 @@
           "signal_bar_t": 1797433800000,
           "observed_at_utc": "2026-12-16T15:19:51.069Z",
           "entry_t": 1797434400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 1325.6,
+          "entered_at_utc": "2026-12-16T15:20:00.000Z",
+          "exit": 1312.3439999999998,
+          "exit_t": 1797435600000,
+          "reason": "STOP",
+          "gross_pct": -1.0000000000000064,
+          "net_pct": {
+            "8": -1.0800000000000065,
+            "16": -1.1600000000000064
+          }
         }
       ],
       "gaps": 0,
@@ -11986,8 +12074,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1797433800000,
-      "last_signal_bar_t": 1797433800000,
+      "last_processed_t": 1797436200000,
+      "last_signal_bar_t": 1797436200000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -17956,10 +18044,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.756Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 54.445,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 54.138,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.5638717972265629,
+          "net_pct": {
+            "8": 0.48387179722656287,
+            "16": 0.40387179722656286
+          }
         },
         {
           "id": "SOL|volbreak|1797430800000",
@@ -17968,10 +18064,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.756Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 54.445,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 54.138,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.5638717972265629,
+          "net_pct": {
+            "8": 0.48387179722656287,
+            "16": 0.40387179722656286
+          }
         },
         {
           "id": "SOL|strict|1797430800000",
@@ -17980,10 +18084,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.756Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 54.445,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 54.138,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.5638717972265629,
+          "net_pct": {
+            "8": 0.48387179722656287,
+            "16": 0.40387179722656286
+          }
         },
         {
           "id": "SOL|mean|1797433800000",
@@ -17992,8 +18104,18 @@
           "signal_bar_t": 1797433800000,
           "observed_at_utc": "2026-12-16T15:19:51.384Z",
           "entry_t": 1797434400000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 54.378,
+          "entered_at_utc": "2026-12-16T15:20:00.000Z",
+          "exit": 53.83422,
+          "exit_t": 1797435600000,
+          "reason": "STOP",
+          "gross_pct": -0.9999999999999966,
+          "net_pct": {
+            "8": -1.0799999999999965,
+            "16": -1.1599999999999966
+          }
         }
       ],
       "gaps": 0,
@@ -18001,8 +18123,8 @@
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1797433800000,
-      "last_signal_bar_t": 1797433800000,
+      "last_processed_t": 1797436200000,
+      "last_signal_bar_t": 1797436200000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
@@ -23251,10 +23373,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.986Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 0.17932,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 0.1791,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.12268570153914676,
+          "net_pct": {
+            "8": 0.04268570153914676,
+            "16": -0.03731429846085324
+          }
         },
         {
           "id": "JUP|volbreak|1797430800000",
@@ -23263,10 +23393,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.986Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 0.17932,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 0.1791,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.12268570153914676,
+          "net_pct": {
+            "8": 0.04268570153914676,
+            "16": -0.03731429846085324
+          }
         },
         {
           "id": "JUP|strict|1797430800000",
@@ -23275,10 +23413,18 @@
           "signal_bar_t": 1797430800000,
           "observed_at_utc": "2026-12-16T14:27:33.986Z",
           "entry_t": 1797431400000,
-          "status": "OPEN",
+          "status": "CLOSED",
           "model": "DELAYED_PAPER_ONLY",
           "entry": 0.17932,
-          "entered_at_utc": "2026-12-16T14:30:00.000Z"
+          "entered_at_utc": "2026-12-16T14:30:00.000Z",
+          "exit": 0.1791,
+          "exit_t": 1797435000000,
+          "reason": "TIME",
+          "gross_pct": 0.12268570153914676,
+          "net_pct": {
+            "8": 0.04268570153914676,
+            "16": -0.03731429846085324
+          }
         }
       ],
       "gaps": 0,
