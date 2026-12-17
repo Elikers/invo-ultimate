@@ -1,0 +1,508 @@
+{
+  "schema": "invo-v6.7-daily-snapshot-1",
+  "created_utc": "2026-12-17T02:03:45.498Z",
+  "historical_window_start_utc": "2026-12-03T02:00:00.000Z",
+  "historical_window_end_utc": "2026-12-17T02:00:00.000Z",
+  "market_status": {
+    "BTC": {
+      "status": "ANALYZED",
+      "trades_by_strategy": {
+        "fusion": {
+          "count": 91,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 23,
+            "winPct": 52.17391304347826,
+            "expectancyPct": -0.15097510224607594,
+            "profitFactor": 0.5864681211337907,
+            "maxDrawdownPct": 4.575545285755721,
+            "compoundedPct": -3.4689649828308577,
+            "grossWins": 4.924573046907319,
+            "grossLosses": 8.397000398567066
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "sweep": {
+          "count": 177,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 38,
+            "winPct": 47.36842105263158,
+            "expectancyPct": -0.10538735293301031,
+            "profitFactor": 0.6763976791060968,
+            "maxDrawdownPct": 7.271418782322785,
+            "compoundedPct": -4.016648500879216,
+            "grossWins": 8.370715351782014,
+            "grossLosses": 12.375434763236406
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "auction": {
+          "count": 24,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 7,
+            "winPct": 28.571428571428573,
+            "expectancyPct": -0.11181027532919506,
+            "profitFactor": 0.4371004894344437,
+            "maxDrawdownPct": 1.1516551011208465,
+            "compoundedPct": -0.7833349191420536,
+            "grossWins": 0.6077572925007813,
+            "grossLosses": 1.3904292198051467
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "pullback": {
+          "count": 137,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 32,
+            "winPct": 50,
+            "expectancyPct": 0.02458569450577213,
+            "profitFactor": 1.1066852214906326,
+            "maxDrawdownPct": 2.3568119269160124,
+            "compoundedPct": 0.7182991102599123,
+            "grossWins": 8.16116778371535,
+            "grossLosses": 7.374425559530641
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "volbreak": {
+          "count": 152,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 37,
+            "winPct": 54.054054054054056,
+            "expectancyPct": 0.008869324750525664,
+            "profitFactor": 1.0398409881974682,
+            "maxDrawdownPct": 2.8058274917197643,
+            "compoundedPct": 0.26229508647426236,
+            "grossWins": 8.565034396190681,
+            "grossLosses": 8.236869380421231
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "mean": {
+          "count": 216,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 45,
+            "winPct": 35.55555555555556,
+            "expectancyPct": -0.23354902709752645,
+            "profitFactor": 0.4105040757477272,
+            "maxDrawdownPct": 10.322925598518005,
+            "compoundedPct": -10.077228048946552,
+            "grossWins": 7.318587051204128,
+            "grossLosses": 17.828293270592816
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "strict": {
+          "count": 48,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 20,
+            "winPct": 50,
+            "expectancyPct": -0.10276333576828955,
+            "profitFactor": 0.6938971314454362,
+            "maxDrawdownPct": 2.6442889298103824,
+            "compoundedPct": -2.0815389864626166,
+            "grossWins": 4.659034019778852,
+            "grossLosses": 6.7143007351446435
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        }
+      }
+    },
+    "ETH": {
+      "status": "ANALYZED",
+      "trades_by_strategy": {
+        "fusion": {
+          "count": 74,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 18,
+            "winPct": 50,
+            "expectancyPct": 0.10669584965942008,
+            "profitFactor": 1.3256459207073437,
+            "maxDrawdownPct": 2.6284110877235562,
+            "compoundedPct": 1.8637392799191854,
+            "grossWins": 7.818112740068611,
+            "grossLosses": 5.89758744619905
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "sweep": {
+          "count": 183,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 42,
+            "winPct": 38.095238095238095,
+            "expectancyPct": -0.25938747648153115,
+            "profitFactor": 0.38269353610258733,
+            "maxDrawdownPct": 12.950376109462614,
+            "compoundedPct": -10.420253754940989,
+            "grossWins": 6.7538062353766275,
+            "grossLosses": 17.648080247600937
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "auction": {
+          "count": 39,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 9,
+            "winPct": 11.11111111111111,
+            "expectancyPct": -0.4429780522829939,
+            "profitFactor": 0.12709266530599353,
+            "maxDrawdownPct": 3.9272036264391907,
+            "compoundedPct": -3.9272036264391907,
+            "grossWins": 0.5804663701307424,
+            "grossLosses": 4.567268840677688
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "pullback": {
+          "count": 133,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 30,
+            "winPct": 43.333333333333336,
+            "expectancyPct": -0.0497382966607838,
+            "profitFactor": 0.8262025813645527,
+            "maxDrawdownPct": 3.0857387700381267,
+            "compoundedPct": -1.5474366396985073,
+            "grossWins": 7.09341532511704,
+            "grossLosses": 8.585564224940553
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "volbreak": {
+          "count": 125,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 30,
+            "winPct": 63.333333333333336,
+            "expectancyPct": 0.29209125948075904,
+            "profitFactor": 2.490422076333311,
+            "maxDrawdownPct": 2.341700542873293,
+            "compoundedPct": 9.048768595808587,
+            "grossWins": 14.642104390411717,
+            "grossLosses": 5.8793666059889444
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "mean": {
+          "count": 208,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 48,
+            "winPct": 35.416666666666664,
+            "expectancyPct": -0.2281740687749412,
+            "profitFactor": 0.4636354509849996,
+            "maxDrawdownPct": 11.790461300243,
+            "compoundedPct": -10.49415262767267,
+            "grossWins": 9.467255430553243,
+            "grossLosses": 20.419610731750417
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "strict": {
+          "count": 31,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 13,
+            "winPct": 46.15384615384615,
+            "expectancyPct": 0.21570505556647787,
+            "profitFactor": 1.5951019755048446,
+            "maxDrawdownPct": 2.7053351437669213,
+            "compoundedPct": 2.771648214592415,
+            "grossWins": 7.516241698898059,
+            "grossLosses": 4.712075976533847
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        }
+      }
+    },
+    "SOL": {
+      "status": "ANALYZED",
+      "trades_by_strategy": {
+        "fusion": {
+          "count": 74,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 25,
+            "winPct": 40,
+            "expectancyPct": -0.12986679368859871,
+            "profitFactor": 0.676308193270966,
+            "maxDrawdownPct": 5.590326621939045,
+            "compoundedPct": -3.276706003195895,
+            "grossWins": 6.783456885499191,
+            "grossLosses": 10.03012672771416
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "sweep": {
+          "count": 202,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 44,
+            "winPct": 52.27272727272727,
+            "expectancyPct": -0.09805240295614678,
+            "profitFactor": 0.6857096711087302,
+            "maxDrawdownPct": 6.19918124283809,
+            "compoundedPct": -4.317390995230374,
+            "grossWins": 9.412829130522121,
+            "grossLosses": 13.727134860592578
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "auction": {
+          "count": 41,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 15,
+            "winPct": 53.333333333333336,
+            "expectancyPct": -0.11973252157276937,
+            "profitFactor": 0.5321441107222844,
+            "maxDrawdownPct": 2.811911046588035,
+            "compoundedPct": -1.7991670335711918,
+            "grossWins": 2.042775062057327,
+            "grossLosses": 3.838762885648868
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "pullback": {
+          "count": 149,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 38,
+            "winPct": 44.73684210526316,
+            "expectancyPct": -0.10906539885889698,
+            "profitFactor": 0.6344762519160079,
+            "maxDrawdownPct": 5.17279744210597,
+            "compoundedPct": -4.129151649874563,
+            "grossWins": 7.193998808802488,
+            "grossLosses": 11.33848396544057
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "volbreak": {
+          "count": 139,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 33,
+            "winPct": 42.42424242424242,
+            "expectancyPct": -0.2107190762319105,
+            "profitFactor": 0.38616563751217625,
+            "maxDrawdownPct": 7.156893377820806,
+            "compoundedPct": -6.769239827789586,
+            "grossWins": 4.374618880272708,
+            "grossLosses": 11.328348395925754
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "mean": {
+          "count": 217,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 48,
+            "winPct": 52.083333333333336,
+            "expectancyPct": -0.09640096391426041,
+            "profitFactor": 0.6641345217215732,
+            "maxDrawdownPct": 5.662742300786602,
+            "compoundedPct": -4.604162741808637,
+            "grossWins": 9.149835829396691,
+            "grossLosses": 13.77708209728119
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "strict": {
+          "count": 36,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 16,
+            "winPct": 43.75,
+            "expectancyPct": -0.20505470568165252,
+            "profitFactor": 0.5958660302810622,
+            "maxDrawdownPct": 4.317000336962485,
+            "compoundedPct": -3.2929043114729772,
+            "grossWins": 4.837411061483545,
+            "grossLosses": 8.118286352389985
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        }
+      }
+    },
+    "JUP": {
+      "status": "ANALYZED",
+      "trades_by_strategy": {
+        "fusion": {
+          "count": 89,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 22,
+            "winPct": 50,
+            "expectancyPct": 0.027015921950527245,
+            "profitFactor": 1.0787777069196385,
+            "maxDrawdownPct": 3.8857922404746605,
+            "compoundedPct": 0.5159267335511419,
+            "grossWins": 8.139000998854604,
+            "grossLosses": 7.544650715943005
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "sweep": {
+          "count": 192,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 40,
+            "winPct": 52.5,
+            "expectancyPct": -0.01629326255220061,
+            "profitFactor": 0.9590448127733012,
+            "maxDrawdownPct": 6.362324427716069,
+            "compoundedPct": -0.8038175886774357,
+            "grossWins": 15.261528506606199,
+            "grossLosses": 15.913259008694222
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "auction": {
+          "count": 31,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 7,
+            "winPct": 57.142857142857146,
+            "expectancyPct": 0.03835948710619412,
+            "profitFactor": 1.4900910901307431,
+            "maxDrawdownPct": 0.36265874236288964,
+            "compoundedPct": 0.2671112529568642,
+            "grossWins": 0.8164072307573176,
+            "grossLosses": 0.5478908210139587
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        },
+        "pullback": {
+          "count": 132,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 34,
+            "winPct": 47.05882352941177,
+            "expectancyPct": -0.08727236377988185,
+            "profitFactor": 0.7347960802142801,
+            "maxDrawdownPct": 5.391975209669236,
+            "compoundedPct": -3.0022622723868575,
+            "grossWins": 8.221338845679172,
+            "grossLosses": 11.188599214195152
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "volbreak": {
+          "count": 114,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 29,
+            "winPct": 51.724137931034484,
+            "expectancyPct": -0.1372984579312229,
+            "profitFactor": 0.6722495903850754,
+            "maxDrawdownPct": 5.825427241561849,
+            "compoundedPct": -3.994474865406983,
+            "grossWins": 8.166781955156285,
+            "grossLosses": 12.148437235161751
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "mean": {
+          "count": 198,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 48,
+            "winPct": 50,
+            "expectancyPct": -0.02347547675442103,
+            "profitFactor": 0.9419937872149087,
+            "maxDrawdownPct": 7.893734997677957,
+            "compoundedPct": -1.3015521014698272,
+            "grossWins": 18.29907703424994,
+            "grossLosses": 19.425899918462143
+          },
+          "screen": "NO_POSITIVE_HISTORICAL_EDGE"
+        },
+        "strict": {
+          "count": 40,
+          "holdout": {
+            "name": "holdout_last_25pct",
+            "start_utc": "2026-12-13T14:00:00.000Z",
+            "end_utc": "2026-12-17T02:00:00.000Z",
+            "count": 15,
+            "winPct": 53.333333333333336,
+            "expectancyPct": 0.0683506378458708,
+            "profitFactor": 1.199134615068103,
+            "maxDrawdownPct": 3.562870832599249,
+            "compoundedPct": 0.9738131727406341,
+            "grossWins": 6.173834903711025,
+            "grossLosses": 5.148575336022963
+          },
+          "screen": "INSUFFICIENT_SAMPLES"
+        }
+      }
+    }
+  },
+  "loss_diagnosis_utc": "2026-12-17T02:03:45.498Z",
+  "regimes_utc": "2026-12-17T02:03:45.498Z",
+  "forward_summary_utc": "2026-12-17T02:04:41.211Z",
+  "warning": "Retrospective historical screens only; no independent proof of profitability."
+}
