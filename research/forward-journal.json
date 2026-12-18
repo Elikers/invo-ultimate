@@ -1,7 +1,7 @@
 {
   "schema": "invo-v6.3-forward-1",
   "started_utc": "2026-11-17T17:56:59.050Z",
-  "updated_utc": "2026-12-18T18:49:48.348Z",
+  "updated_utc": "2026-12-18T22:30:12.054Z",
   "settings": {
     "stop_pct": 1,
     "target_pct": 1.5,
@@ -16,8 +16,8 @@
   },
   "markets": {
     "BTC": {
-      "last_processed_t": 1797619200000,
-      "last_signal_bar_t": 1797619200000,
+      "last_processed_t": 1797632700000,
+      "last_signal_bar_t": 1797632700000,
       "observations": [
         {
           "id": "BTC|sweep|1794939900000",
@@ -6805,8 +6805,8 @@
       "unavailable_runs": 0
     },
     "ETH": {
-      "last_processed_t": 1797619200000,
-      "last_signal_bar_t": 1797619200000,
+      "last_processed_t": 1797632700000,
+      "last_signal_bar_t": 1797632700000,
       "observations": [
         {
           "id": "ETH|volbreak|1794939600000",
@@ -12854,8 +12854,8 @@
       "unavailable_runs": 0
     },
     "SOL": {
-      "last_processed_t": 1797619200000,
-      "last_signal_bar_t": 1797619200000,
+      "last_processed_t": 1797632700000,
+      "last_signal_bar_t": 1797632700000,
       "observations": [
         {
           "id": "SOL|pullback|1794940800000",
@@ -19343,8 +19343,8 @@
       "unavailable_runs": 0
     },
     "JUP": {
-      "last_processed_t": 1797619200000,
-      "last_signal_bar_t": 1797619200000,
+      "last_processed_t": 1797632700000,
+      "last_signal_bar_t": 1797632700000,
       "observations": [
         {
           "id": "JUP|pullback|1794940800000",
@@ -24913,8 +24913,18 @@
           "signal_bar_t": 1797619200000,
           "observed_at_utc": "2026-12-18T18:48:59.222Z",
           "entry_t": 1797619800000,
-          "status": "PENDING",
-          "model": "DELAYED_PAPER_ONLY"
+          "status": "CLOSED",
+          "model": "DELAYED_PAPER_ONLY",
+          "entry": 0.20019,
+          "entered_at_utc": "2026-12-18T18:50:00.000Z",
+          "exit": 0.20015,
+          "exit_t": 1797623400000,
+          "reason": "TIME",
+          "gross_pct": -0.019981018032874893,
+          "net_pct": {
+            "8": -0.0999810180328749,
+            "16": -0.1799810180328749
+          }
         }
       ],
       "gaps": 0,
