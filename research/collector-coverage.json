@@ -1,36 +1,38 @@
 {
   "schema": "invo-v6.8.3-coverage-1",
-  "checked_utc": "2026-12-23T23:47:45.200Z",
+  "checked_utc": "2026-12-24T01:50:31.250Z",
   "heartbeat_age_minutes": 0,
-  "expected_completed_candle_utc": "2026-12-23T23:45:00.000Z",
-  "markets_with_current_completed_candle": 4,
+  "expected_completed_candle_utc": "2026-12-24T01:50:00.000Z",
+  "markets_with_current_completed_candle": 3,
   "total_markets": 4,
   "markets": {
     "BTC": {
       "status": "OK",
-      "last_processed_completed_candle_utc": "2026-12-23T23:45:00.000Z",
+      "last_processed_completed_candle_utc": "2026-12-24T01:50:00.000Z",
       "behind_latest_completed_minutes": 0,
       "full_latest_coverage": true
     },
     "ETH": {
       "status": "OK",
-      "last_processed_completed_candle_utc": "2026-12-23T23:45:00.000Z",
+      "last_processed_completed_candle_utc": "2026-12-24T01:50:00.000Z",
       "behind_latest_completed_minutes": 0,
       "full_latest_coverage": true
     },
     "SOL": {
       "status": "OK",
-      "last_processed_completed_candle_utc": "2026-12-23T23:45:00.000Z",
+      "last_processed_completed_candle_utc": "2026-12-24T01:50:00.000Z",
       "behind_latest_completed_minutes": 0,
       "full_latest_coverage": true
     },
     "JUP": {
-      "status": "OK",
-      "last_processed_completed_candle_utc": "2026-12-23T23:45:00.000Z",
-      "behind_latest_completed_minutes": 0,
-      "full_latest_coverage": true
+      "status": "UNAVAILABLE",
+      "last_processed_completed_candle_utc": null,
+      "behind_latest_completed_minutes": null,
+      "full_latest_coverage": false
     }
   },
-  "flags": [],
+  "flags": [
+    "FULL_MARKET_CANDLE_COVERAGE_UNVERIFIED"
+  ],
   "interpretation": "Read-only collector health. Fresh completed candles do not imply forward signals, fills or profitability; a later check cannot recover missed signal observation time."
 }
