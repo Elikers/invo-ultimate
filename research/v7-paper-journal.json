@@ -2,11 +2,11 @@
   "schema": "invo-v7.3-candidate-paper-1",
   "registered_utc": "2026-11-17T23:57:00.000Z",
   "initialized_utc": "2026-11-18T00:01:16.408Z",
-  "updated_utc": "2026-12-29T17:54:46.470Z",
+  "updated_utc": "2026-12-29T22:29:04.513Z",
   "markets": {
     "JUP": {
-      "last_processed_t": 1798566300000,
-      "last_signal_bar_t": 1798566300000,
+      "last_processed_t": 1798582800000,
+      "last_signal_bar_t": 1798582800000,
       "observations": [
         {
           "id": "JUP|volbreak|BASELINE_FROZEN|1794969900000",
@@ -3370,12 +3370,23 @@
           "signal_bar_t": 1798566300000,
           "observed_at_utc": "2026-12-29T17:54:46.072Z",
           "entry_t": 1798566900000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19006,
+          "entered_at_utc": "2026-12-29T17:55:00.000Z",
+          "exit": 0.18720910000000002,
+          "exit_t": 1798568700000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999944,
+          "net_pct": {
+            "8": 1.4199999999999944,
+            "16": 1.3399999999999945,
+            "24": 1.2599999999999945
+          }
         },
         {
           "id": "JUP|volbreak|CANDIDATE_SHORTER_TIME_EXIT|1798566300000",
@@ -3385,12 +3396,23 @@
           "signal_bar_t": 1798566300000,
           "observed_at_utc": "2026-12-29T17:54:46.072Z",
           "entry_t": 1798566900000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19006,
+          "entered_at_utc": "2026-12-29T17:55:00.000Z",
+          "exit": 0.18720910000000002,
+          "exit_t": 1798568700000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999944,
+          "net_pct": {
+            "8": 1.4199999999999944,
+            "16": 1.3399999999999945,
+            "24": 1.2599999999999945
+          }
         },
         {
           "id": "JUP|volbreak|CANDIDATE_TIGHTER_STOP|1798566300000",
@@ -3400,8 +3422,64 @@
           "signal_bar_t": 1798566300000,
           "observed_at_utc": "2026-12-29T17:54:46.072Z",
           "entry_t": 1798566900000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
+          "stop_pct": 0.8,
+          "target_pct": 1.5,
+          "hold_bars": 12,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.19006,
+          "entered_at_utc": "2026-12-29T17:55:00.000Z",
+          "exit": 0.18720910000000002,
+          "exit_t": 1798568700000,
+          "reason": "TARGET",
+          "gross_pct": 1.4999999999999944,
+          "net_pct": {
+            "8": 1.4199999999999944,
+            "16": 1.3399999999999945,
+            "24": 1.2599999999999945
+          }
+        },
+        {
+          "id": "JUP|volbreak|BASELINE_FROZEN|1798582800000",
+          "coin": "JUP",
+          "strategy": "volbreak",
+          "variant": "BASELINE_FROZEN",
+          "signal_bar_t": 1798582800000,
+          "observed_at_utc": "2026-12-29T22:29:04.262Z",
+          "entry_t": 1798583400000,
+          "status": "PENDING",
+          "side": "LONG",
+          "stop_pct": 1,
+          "target_pct": 1.5,
+          "hold_bars": 12,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+        },
+        {
+          "id": "JUP|volbreak|CANDIDATE_SHORTER_TIME_EXIT|1798582800000",
+          "coin": "JUP",
+          "strategy": "volbreak",
+          "variant": "CANDIDATE_SHORTER_TIME_EXIT",
+          "signal_bar_t": 1798582800000,
+          "observed_at_utc": "2026-12-29T22:29:04.262Z",
+          "entry_t": 1798583400000,
+          "status": "PENDING",
+          "side": "LONG",
+          "stop_pct": 1,
+          "target_pct": 1.5,
+          "hold_bars": 8,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+        },
+        {
+          "id": "JUP|volbreak|CANDIDATE_TIGHTER_STOP|1798582800000",
+          "coin": "JUP",
+          "strategy": "volbreak",
+          "variant": "CANDIDATE_TIGHTER_STOP",
+          "signal_bar_t": 1798582800000,
+          "observed_at_utc": "2026-12-29T22:29:04.262Z",
+          "entry_t": 1798583400000,
+          "status": "PENDING",
+          "side": "LONG",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
@@ -3411,8 +3489,8 @@
       "gaps": 0
     },
     "SOL": {
-      "last_processed_t": 1798566300000,
-      "last_signal_bar_t": 1798566300000,
+      "last_processed_t": 1798582800000,
+      "last_signal_bar_t": 1798582800000,
       "observations": [
         {
           "id": "SOL|pullback|BASELINE_FROZEN|1795004700000",
