@@ -2,11 +2,11 @@
   "schema": "invo-v7.3-candidate-paper-1",
   "registered_utc": "2026-11-17T23:57:00.000Z",
   "initialized_utc": "2026-11-18T00:01:16.408Z",
-  "updated_utc": "2026-12-31T07:18:17.033Z",
+  "updated_utc": "2026-12-31T08:02:32.697Z",
   "markets": {
     "JUP": {
-      "last_processed_t": 1798701000000,
-      "last_signal_bar_t": 1798701000000,
+      "last_processed_t": 1798703700000,
+      "last_signal_bar_t": 1798703700000,
       "observations": [
         {
           "id": "JUP|volbreak|BASELINE_FROZEN|1794969900000",
@@ -3526,12 +3526,14 @@
           "signal_bar_t": 1798701000000,
           "observed_at_utc": "2026-12-31T07:18:16.695Z",
           "entry_t": 1798701600000,
-          "status": "PENDING",
+          "status": "OPEN",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.20045,
+          "entered_at_utc": "2026-12-31T07:20:00.000Z"
         },
         {
           "id": "JUP|volbreak|CANDIDATE_SHORTER_TIME_EXIT|1798701000000",
@@ -3541,12 +3543,23 @@
           "signal_bar_t": 1798701000000,
           "observed_at_utc": "2026-12-31T07:18:16.695Z",
           "entry_t": 1798701600000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 1,
           "target_pct": 1.5,
           "hold_bars": 8,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.20045,
+          "entered_at_utc": "2026-12-31T07:20:00.000Z",
+          "exit": 0.20114,
+          "exit_t": 1798704000000,
+          "reason": "TIME",
+          "gross_pct": -0.3442254926415685,
+          "net_pct": {
+            "8": -0.4242254926415685,
+            "16": -0.5042254926415685,
+            "24": -0.5842254926415684
+          }
         },
         {
           "id": "JUP|volbreak|CANDIDATE_TIGHTER_STOP|1798701000000",
@@ -3556,19 +3569,30 @@
           "signal_bar_t": 1798701000000,
           "observed_at_utc": "2026-12-31T07:18:16.695Z",
           "entry_t": 1798701600000,
-          "status": "PENDING",
+          "status": "CLOSED",
           "side": "SHORT",
           "stop_pct": 0.8,
           "target_pct": 1.5,
           "hold_bars": 12,
-          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY",
+          "entry": 0.20045,
+          "entered_at_utc": "2026-12-31T07:20:00.000Z",
+          "exit": 0.2020536,
+          "exit_t": 1798703400000,
+          "reason": "STOP",
+          "gross_pct": -0.8000000000000054,
+          "net_pct": {
+            "8": -0.8800000000000053,
+            "16": -0.9600000000000054,
+            "24": -1.0400000000000054
+          }
         }
       ],
       "gaps": 0
     },
     "SOL": {
-      "last_processed_t": 1798701000000,
-      "last_signal_bar_t": 1798701000000,
+      "last_processed_t": 1798703700000,
+      "last_signal_bar_t": 1798703700000,
       "observations": [
         {
           "id": "SOL|pullback|BASELINE_FROZEN|1795004700000",
@@ -8873,6 +8897,51 @@
             "16": 0.5036354518404693,
             "24": 0.42363545184046936
           }
+        },
+        {
+          "id": "SOL|pullback|BASELINE_FROZEN|1798703700000",
+          "coin": "SOL",
+          "strategy": "pullback",
+          "variant": "BASELINE_FROZEN",
+          "signal_bar_t": 1798703700000,
+          "observed_at_utc": "2026-12-31T08:02:32.697Z",
+          "entry_t": 1798704300000,
+          "status": "PENDING",
+          "side": "SHORT",
+          "stop_pct": 1,
+          "target_pct": 1.5,
+          "hold_bars": 12,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+        },
+        {
+          "id": "SOL|pullback|CANDIDATE_SHORTER_TIME_EXIT|1798703700000",
+          "coin": "SOL",
+          "strategy": "pullback",
+          "variant": "CANDIDATE_SHORTER_TIME_EXIT",
+          "signal_bar_t": 1798703700000,
+          "observed_at_utc": "2026-12-31T08:02:32.697Z",
+          "entry_t": 1798704300000,
+          "status": "PENDING",
+          "side": "SHORT",
+          "stop_pct": 1,
+          "target_pct": 1.5,
+          "hold_bars": 8,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
+        },
+        {
+          "id": "SOL|pullback|CANDIDATE_TIGHTER_STOP|1798703700000",
+          "coin": "SOL",
+          "strategy": "pullback",
+          "variant": "CANDIDATE_TIGHTER_STOP",
+          "signal_bar_t": 1798703700000,
+          "observed_at_utc": "2026-12-31T08:02:32.697Z",
+          "entry_t": 1798704300000,
+          "status": "PENDING",
+          "side": "SHORT",
+          "stop_pct": 0.8,
+          "target_pct": 1.5,
+          "hold_bars": 12,
+          "model": "EXPERIMENTAL_DELAYED_PAPER_ONLY"
         }
       ],
       "gaps": 0
